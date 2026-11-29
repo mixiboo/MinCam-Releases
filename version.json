@@ -1,7 +1,13 @@
 {
-  "versionCode": 16,
-  "versionName": "1.9.0",
-  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-1.9.0.apk",
-  "sha256": "2979ca021a79cbc803df73f31057aa5439c55c2649d17560ebc53395b920d848",
-  "notes": "클린 미니멀 디자인, 라이트/다크 테마, 실시간 보기에서 배율·밝기 조절, 밤에 밝게 보이는 야간 투시 모드(자동)"
+  "versionCode": 17,
+  "versionName": "1.9.1",
+  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-1.9.1.apk",
+  "sha256": "73bf5cbb6d075faf5d645cc7b0ab01cfa4365445941b93ffb500c8fb09270710",
+  "notes": "워치 앱 연결 기능 추가 (워치 MinCam 앱에서 '폰에서 연결하기'를 누르면 로그인이 넘어가요)",
+  "watch": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-Watch-1.0.0.apk",
+    "sha256": "8abaccaa37e91ed5171b8aad672f12316f412f478b289defdec8d0412a5cb2b9"
+  }
 }
