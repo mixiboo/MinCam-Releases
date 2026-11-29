@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.8.4",
-  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-1.8.4.apk",
-  "sha256": "38b98b14b6ad6843f196117285edfa9cec0eda4e2affcdfbe9d8a69d27103688",
-  "notes": "카메라 화면 비율 4:3 센서 전체(기본)·16:9 선택, 카메라 켜기/끄기 버튼을 카드·패드 화면에 추가, 새 버전이 있으면 맨 위에 알림"
+  "versionCode": 15,
+  "versionName": "1.8.5",
+  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-1.8.5.apk",
+  "sha256": "ad31e897cb26ef920526e76cfcbc34cbaaa14c145da7dc04de0c85a44ae53d38",
+  "notes": "움직임이 감지될 때만 녹화(기본, 설정에서 계속 녹화로 변경 가능), 감시 끄기/켜기 버튼, 폰 아래쪽 바(카메라·이벤트·로그·더보기), 타임랩스 검은 사진 수정"
 }
