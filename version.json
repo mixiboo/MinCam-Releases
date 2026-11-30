@@ -1,9 +1,9 @@
 {
-  "versionCode": 19,
-  "versionName": "1.9.3",
-  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-1.9.3.apk",
-  "sha256": "d8dfe96fb1cf3888b6a43766299349f9b9b72e09ff906634147f1f414e8bd560",
-  "notes": "패드 카메라 화면을 시계형으로 바꿨어요 (큰 시계와 상태 한 줄)",
+  "versionCode": 20,
+  "versionName": "1.9.4",
+  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-1.9.4.apk",
+  "sha256": "6c75fd82a8ae51997af56c3cf83afcd4c253639e0a4f78d75253e661fad11ef8",
+  "notes": "패드 설정에서 꺼진 화면을 '완전히 까맣게' 또는 '어두운 시계'로 고를 수 있어요",
   "watch": {
     "versionCode": 1,
     "versionName": "1.0.0",
