@@ -1,9 +1,9 @@
 {
-  "versionCode": 18,
-  "versionName": "1.9.2",
-  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-1.9.2.apk",
-  "sha256": "cd82e90ea97208b371a1b93f673e31270ce51d5172118c07cf4ad09d12568fb1",
-  "notes": "이벤트·로그·패드 녹화 영상을 하나씩 삭제할 수 있어요, 영상 재생할 때 소리 끄기 버튼",
+  "versionCode": 19,
+  "versionName": "1.9.3",
+  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-1.9.3.apk",
+  "sha256": "d8dfe96fb1cf3888b6a43766299349f9b9b72e09ff906634147f1f414e8bd560",
+  "notes": "패드 카메라 화면을 시계형으로 바꿨어요 (큰 시계와 상태 한 줄)",
   "watch": {
     "versionCode": 1,
     "versionName": "1.0.0",
