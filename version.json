@@ -1,9 +1,9 @@
 {
-  "versionCode": 22,
-  "versionName": "1.9.6",
-  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-1.9.6.apk",
-  "sha256": "05249829ab13190d738e400e5af118c2211dde368d74f31f343ab5d8df7be3a0",
-  "notes": "실시간 보기 화면을 5가지 모양 중에 고를 수 있어요 (위쪽 버튼), 새 화질·프레임 선택, 다크 모드 색 수정",
+  "versionCode": 23,
+  "versionName": "1.9.7",
+  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-1.9.7.apk",
+  "sha256": "5d8f2ce52161c0b4c7a233548bdb2d22dcb038267db3fb2c31b5b14b5fa39022",
+  "notes": "카드와 패드에 지금 하는 일 표시(녹화 중·쉬는 중·어두움·가림), 실시간·절전모드·몇 분 전 표시, 루팅된 패드 전용 기능, 장시간 오프라인 카메라 접기",
   "watch": {
     "versionCode": 2,
     "versionName": "1.1.0",
