@@ -1,9 +1,9 @@
 {
-  "versionCode": 24,
-  "versionName": "1.9.8",
-  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-1.9.8.apk",
-  "sha256": "534576f560914b78a5b1101291e0af899714a95e3b812a7ce1286c858e6bf214",
-  "notes": "고급 기기 기능(화면 보기·재부팅 등)을 루팅 없이 Shizuku 로도 쓸 수 있어요. 카드와 패드에 지금 하는 일 표시, 장시간 오프라인 카메라 접기",
+  "versionCode": 25,
+  "versionName": "1.9.9",
+  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-1.9.9.apk",
+  "sha256": "3a9ec6ba13f8ef117bbb3bd7d9b9830764c87df4d7ffcc1d799e5b333172f419",
+  "notes": "사진을 훨씬 빨리 불러와요. 한 번 본 사진은 다음부터 바로 떠요. 타임랩스도 더 빨리 받아요",
   "watch": {
     "versionCode": 2,
     "versionName": "1.1.0",
