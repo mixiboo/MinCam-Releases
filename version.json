@@ -1,9 +1,9 @@
 {
-  "versionCode": 23,
-  "versionName": "1.9.7",
-  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-1.9.7.apk",
-  "sha256": "5d8f2ce52161c0b4c7a233548bdb2d22dcb038267db3fb2c31b5b14b5fa39022",
-  "notes": "카드와 패드에 지금 하는 일 표시(녹화 중·쉬는 중·어두움·가림), 실시간·절전모드·몇 분 전 표시, 루팅된 패드 전용 기능, 장시간 오프라인 카메라 접기",
+  "versionCode": 24,
+  "versionName": "1.9.8",
+  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-1.9.8.apk",
+  "sha256": "534576f560914b78a5b1101291e0af899714a95e3b812a7ce1286c858e6bf214",
+  "notes": "고급 기기 기능(화면 보기·재부팅 등)을 루팅 없이 Shizuku 로도 쓸 수 있어요. 카드와 패드에 지금 하는 일 표시, 장시간 오프라인 카메라 접기",
   "watch": {
     "versionCode": 2,
     "versionName": "1.1.0",
