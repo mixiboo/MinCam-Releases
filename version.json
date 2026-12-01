@@ -1,9 +1,9 @@
 {
-  "versionCode": 27,
-  "versionName": "2.0.0",
-  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-2.0.0.apk",
-  "sha256": "f1b24407deaf509519676060345c101dd8391381ede51576940c7b600b9ed894",
-  "notes": "폰에서 패드 화면 모드·어두운 시계·테마·잠금을 바꿀 수 있어요. 공지 기능, 오류 자동 보고가 추가됐어요",
+  "versionCode": 28,
+  "versionName": "2.0.1",
+  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-2.0.1.apk",
+  "sha256": "7946c9f56d09c7846f65b6fa757dab0906d8e4bbfa197fb73403f53dc72610d5",
+  "notes": "패드가 지금 어떤 화면인지 폰에서 보이고, 깨우기·어둡게·카메라 화면으로 바꿀 수 있어요",
   "watch": {
     "versionCode": 2,
     "versionName": "1.1.0",
