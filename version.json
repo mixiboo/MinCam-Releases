@@ -1,13 +1,13 @@
 {
-  "versionCode": 30,
-  "versionName": "2.0.3",
-  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-2.0.3.apk",
-  "sha256": "4d0a315ba8d8511311caa04851518852b07aae1bbb1d3aa1e2ee0adadc676a2b",
-  "notes": "폰·워치에서 패드 화면을 바꾸면 패드 오른쪽 위에 알림이 떠요. 워치 앱 1.2.0에서 패드 화면 전환과 원격 제어를 할 수 있어요",
+  "versionCode": 31,
+  "versionName": "2.0.4",
+  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-2.0.4.apk",
+  "sha256": "f972f12ee12049f503cc78a4dc614ef04cb4ca015715891733c5d7e0ce6d24a5",
+  "notes": "워치에서 실시간 보기(화질 선택)를 할 수 있어요. 워치 앱 1.3.0도 같이 받아 주세요",
   "watch": {
-    "versionCode": 3,
-    "versionName": "1.2.0",
-    "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-Watch-1.2.0.apk",
-    "sha256": "372692206b854a850897b593b42d2f37228e3cb0bb89c883910e5044d9c50d3f"
+    "versionCode": 4,
+    "versionName": "1.3.0",
+    "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-Watch-1.3.0.apk",
+    "sha256": "f042858e635bdcfddb55b61a55fd3b77373b2f440e15e8964741515ad3bacd69"
   }
 }
