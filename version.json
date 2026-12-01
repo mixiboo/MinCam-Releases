@@ -1,13 +1,13 @@
 {
-  "versionCode": 20,
-  "versionName": "1.9.4",
-  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-1.9.4.apk",
-  "sha256": "6c75fd82a8ae51997af56c3cf83afcd4c253639e0a4f78d75253e661fad11ef8",
-  "notes": "패드 설정에서 꺼진 화면을 '완전히 까맣게' 또는 '어두운 시계'로 고를 수 있어요",
+  "versionCode": 21,
+  "versionName": "1.9.5",
+  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-1.9.5.apk",
+  "sha256": "b3202085e3c521035a0e1c2719c971e9acc97b3363e82b14c86705398764e460",
+  "notes": "오래 켜면 느려지던 문제·재시작 후 안 켜지던 문제 수정, 감시 방식 3가지, 잠금 PIN·비밀번호·패턴, 사이렌·메시지 소리 고르기, 화질 144p~4K·15~60fps, 절전 모드, 타임랩스 진행률, 연결 표시",
   "watch": {
-    "versionCode": 1,
-    "versionName": "1.0.0",
-    "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-Watch-1.0.0.apk",
-    "sha256": "8abaccaa37e91ed5171b8aad672f12316f412f478b289defdec8d0412a5cb2b9"
+    "versionCode": 2,
+    "versionName": "1.1.0",
+    "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-Watch-1.1.0.apk",
+    "sha256": "88fb8026376d561991b51d0bfa868c4cbbe1cce34ff54c9fe10460b397bba777"
   }
 }
