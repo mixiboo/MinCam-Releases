@@ -1,13 +1,13 @@
 {
-  "versionCode": 29,
-  "versionName": "2.0.2",
-  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-2.0.2.apk",
-  "sha256": "8ae36f236cc0901d8413f9dd9170671569b96cfb622c87d40624532b473ab87a",
-  "notes": "폰에서 패드 잠금을 입력해 패드 화면(설정·이벤트 등)을 열 수 있어요. 새 버전이 있어도 '최신 버전'으로 뜨던 문제를 고쳤어요",
+  "versionCode": 30,
+  "versionName": "2.0.3",
+  "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-2.0.3.apk",
+  "sha256": "4d0a315ba8d8511311caa04851518852b07aae1bbb1d3aa1e2ee0adadc676a2b",
+  "notes": "폰·워치에서 패드 화면을 바꾸면 패드 오른쪽 위에 알림이 떠요. 워치 앱 1.2.0에서 패드 화면 전환과 원격 제어를 할 수 있어요",
   "watch": {
-    "versionCode": 2,
-    "versionName": "1.1.0",
-    "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-Watch-1.1.0.apk",
-    "sha256": "88fb8026376d561991b51d0bfa868c4cbbe1cce34ff54c9fe10460b397bba777"
+    "versionCode": 3,
+    "versionName": "1.2.0",
+    "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-Watch-1.2.0.apk",
+    "sha256": "372692206b854a850897b593b42d2f37228e3cb0bb89c883910e5044d9c50d3f"
   }
 }
