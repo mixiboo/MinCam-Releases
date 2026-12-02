@@ -9,5 +9,12 @@
     "versionName": "1.3.0",
     "apk": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-Watch-1.3.0.apk",
     "sha256": "f042858e635bdcfddb55b61a55fd3b77373b2f440e15e8964741515ad3bacd69"
+  },
+  "desktop": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "url": "https://raw.githubusercontent.com/mixiboo/MinCam-Releases/main/MinCam-PC-Setup-1.0.0.exe",
+    "sha256": "4c16601335061951510e92b7d9548859cccb5a204ad769648d1e82fbb79927aa",
+    "notes": "MinCam PC 첫 버전"
   }
 }
